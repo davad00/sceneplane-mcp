@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "sceneplane": {
+      "type": "http",
+      "url": "https://mcp.sceneplane.online/v1"
+    }
+  }
+}
