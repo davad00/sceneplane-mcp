@@ -48,6 +48,10 @@ codex mcp add sceneplane --url https://mcp.sceneplane.online/v1
 codex mcp login sceneplane
 ```
 
+### Cline
+
+Use the [Cline installation guide](llms-install.md). Cline's remote JSON transport is `streamableHttp`; authentication belongs in private client settings. The guide includes a read-only connection check before starting a compute job.
+
 ### Other MCP clients
 
 Add a remote HTTP server with the endpoint above and choose OAuth. The included [`.mcp.json`](.mcp.json) contains the connection definition for clients that accept that format. Client support, plan requirements, and administrator settings vary; use the dashboard's client-specific instructions.
