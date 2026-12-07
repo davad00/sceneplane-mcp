@@ -4,6 +4,8 @@ Give your AI agent cloud Blender. Build, inspect, render, animate, and export ed
 
 **[Make your first 3D asset free — no credit card](https://sceneplane.online/launch?utm_source=github&utm_medium=repository&utm_campaign=first_project&utm_content=readme).** Free includes 30 compute minutes per month. Blender runs in the cloud; your agent runs in the client you choose.
 
+[Share your first render or ask a setup question in the welcome thread](https://github.com/davad00/sceneplane-mcp/discussions/1).
+
 ## Actual Sceneplane examples
 
 ### ELARA No.4 brass orrery
