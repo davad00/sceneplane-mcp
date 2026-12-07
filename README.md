@@ -6,6 +6,22 @@ Give your AI agent cloud Blender. Build, inspect, render, animate, and export ed
 
 ## Actual Sceneplane examples
 
+### ELARA No.4 brass orrery
+
+![Painted planets on slender brass arms above a stack of exposed gears. A hand crank extends over the calendar dial.](assets/elara-no4.png)
+
+Look beneath the planets to see how the layers of the gear train fit around the central shaft.
+
+[Explore ELARA No.4 in 3D](https://sceneplane.online/viewer?m=elara-no4-launch) · [Editable Blender file](https://sceneplane.online/gallery-assets/elara-no4-launch-20261207.blend?dl=1) · [GLB](https://sceneplane.online/gallery-assets/elara-no4-launch-20261207.glb?dl=1)
+
+### HALCYON 30 valve amplifier
+
+![A wood-sided amplifier with glass valves and two analog meters. Its wire cage sits beside the chassis.](assets/halcyon-30.png)
+
+With the cage off, you can look through the glass valves and see the filaments and plates inside.
+
+[Explore HALCYON 30 in 3D](https://sceneplane.online/viewer?m=halcyon-30-launch) · [Editable Blender file](https://sceneplane.online/gallery-assets/halcyon-30-launch-20261207.blend?dl=1) · [GLB](https://sceneplane.online/gallery-assets/halcyon-30-launch-20261207.glb?dl=1)
+
 ### VESPER No.7
 
 ![VESPER No.7: dark green portable typewriter with round keys, ribbon spools, a typed sheet, and its removed service panel.](assets/vesper-no7.png)
