@@ -8,6 +8,8 @@ Give your AI agent cloud Blender. Build, inspect, render, animate, and export ed
 
 ## Actual Sceneplane examples
 
+[Open the December gallery and ELARA film](https://github.com/davad00/sceneplane-mcp/releases/tag/gallery-20261208) for seven editable Blender scenes and a 30-second look inside the orrery.
+
 ### ELARA No.4 brass orrery
 
 ![Painted planets on slender brass arms above a stack of exposed gears. A hand crank extends over the calendar dial.](assets/elara-no4.png)
