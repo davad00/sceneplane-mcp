@@ -1,5 +1,7 @@
 # Sceneplane MCP
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-davad00-sceneplane-mcp-74d3194c/badge.svg)](https://www.tensorblock.co/mcp/servers/github-davad00-sceneplane-mcp-74d3194c)
+
 Give your AI agent cloud Blender. Build, inspect, render, animate, and export editable 3D scenes through a remote MCP connection.
 
 **[Make your first 3D asset free — no credit card](https://sceneplane.online/launch?utm_source=github&utm_medium=repository&utm_campaign=first_project&utm_content=readme).** Free includes 30 compute minutes per month. Blender runs in the cloud; your agent runs in the client you choose.
